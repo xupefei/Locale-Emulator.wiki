@@ -1,5 +1,3 @@
-**English version is down below.**
-
 ### 为啥要停止支持？
 
 ~~LE耽误我玩舰娘。~~我正在使用只有 128G SSD 的超极本和 Windows 10 系统。内存太小空间不够下载太慢，我决定不干了。
