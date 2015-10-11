@@ -16,7 +16,7 @@
 
 ### Why you dropped the support?
 
-I am now currently using Windows 10 on a ultrabook with only 128GB SSD. Due to the limited SSD space, RAM and network speed, I am not able to look into your issue.
+I am now using Windows 10 on a ultrabook with only 128GB SSD. Due to the limited SSD space, RAM and network speed, I am not able to look into your issue.
 
 ### I am now using Windows 7/8/8.1. Can I still use Locale Emulator?
 
